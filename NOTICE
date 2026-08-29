@@ -1,0 +1,16 @@
+Mac Relay Server (Really Remote)
+Copyright 2026 Particle Waves Technology LLC
+
+Mac Relay Server is proprietary software. This repository distributes binaries only.
+
+Versions published before 2026-08-26 were released under the Apache License 2.0, and that grant
+remains in effect for those versions -- it is not withdrawn by this change.
+
+---
+
+This product bundles third-party software (tmux and libevent) inside its
+distributed macOS application. Their respective license texts are included in
+the app bundle at Contents/Resources/LICENSES/.
+
+The Really Remote iOS and Apple Watch apps are separate, proprietary products
+and are not covered by this license.
