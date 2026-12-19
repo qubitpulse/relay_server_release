@@ -1,0 +1,9 @@
+Mac Relay Server, version 0.3.0
+Copyright 2026 Particle Waves Technology LLC
+https://particlewaves.org
+
+Proprietary software, distributed here as binaries only. Versions published
+before 2026-08-26 remain under the Apache License 2.0.
+
+Bundles tmux and libevent. Their licenses ship in the app at
+Contents/Resources/LICENSES/
